@@ -1,0 +1,1 @@
+export type TaskFilterMode = "all" | "open" | "completed";

@@ -1,0 +1,17 @@
+{
+  "inspiredBy": "awesome-copilot/hooks/tool-guardian/hooks.json",
+  "version": 1,
+  "hooks": {
+    "userPromptSubmitted": [
+      {
+        "type": "command",
+        "bash": ".github/hooks/api-contract-guard/validate-contract.sh",
+        "cwd": ".",
+        "env": {
+          "CONTRACT_GUARD_MODE": "warn"
+        },
+        "timeoutSec": 10
+      }
+    ]
+  }
+}

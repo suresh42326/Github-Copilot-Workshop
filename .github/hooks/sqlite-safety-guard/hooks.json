@@ -1,0 +1,17 @@
+{
+  "inspiredBy": "awesome-copilot/hooks/tool-guardian/hooks.json",
+  "version": 1,
+  "hooks": {
+    "preToolUse": [
+      {
+        "type": "command",
+        "bash": ".github/hooks/sqlite-safety-guard/guard-sqlite.sh",
+        "cwd": ".",
+        "env": {
+          "SQLITE_GUARD_MODE": "block"
+        },
+        "timeoutSec": 10
+      }
+    ]
+  }
+}
